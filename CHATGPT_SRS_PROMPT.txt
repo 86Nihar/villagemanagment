@@ -1,0 +1,50 @@
+Please generate a comprehensive Software Requirements Specification (SRS) document for a web application called "Smart Rural Services Platform".
+
+Project Overview:
+The "Smart Rural Services Platform" is a full-stack web portal aimed at empowering rural areas by providing digitized access to essential services. It bridges the gap between rural citizens and critical facilities through e-Governance, Telemedicine, and a Digital Marketplace.
+
+Key Objectives:
+1. Provide a centralized hub for rural citizens to access government schemes and lodge complaints.
+2. Enable telemedicine by allowing citizens to book online appointments with certified doctors.
+3. Foster the local economy through a marketplace where farmers and local artisans can buy and sell their produce directly.
+
+User Roles & Capabilities:
+1. Citizen:
+   - Register securely using Mobile OTP verification and strict password policies.
+   - View and apply for government schemes.
+   - File and track rural issues/complaints securely.
+   - Browse the local marketplace to buy products.
+   - Book telemedicine appointments with registered doctors.
+2. Admin:
+   - Access a centralized visualization dashboard.
+   - Add, edit, and manage government schemes.
+   - Manage and monitor all users registered on the platform.
+   - Review, triage, and update the status of complaints filed by citizens.
+3. Doctor:
+   - Register specifying a particular medical specialization.
+   - View assigned appointments and patient details on their dashboard.
+4. Seller (Farmer/Artisan):
+   - Access the marketplace to list and sell agricultural produce or local goods directly to consumers.
+
+Technology Stack:
+- Frontend: HTML5, Custom CSS3 animations (Polygon glassmorphism), Bootstrap 5, EJS templating engine.
+- Backend: Node.js, Express.js.
+- Database: MongoDB (using Mongoose ODM).
+- Authentication: JSON Web Tokens (JWT) stored in HttpOnly cookies, bcrypt for password hashing.
+- Features: Real-time form validation and simulated OTP mobile verification for registration.
+
+Key System Features:
+1. Role-Based Access Control (RBAC): Distinct routing, dashboards, and permissions separated for Citizens, Admins, Doctors, and Sellers.
+2. Modern Premium UI/UX: Animated "Polygon Village" landing page, global hover animations, and a fully mobile-responsive interface.
+3. e-Governance Module: Dynamic data mapping of schemes from the database, and scalable complaint tracking state machine.
+4. Telemedicine Scheduler: Appointment booking system integrating Doctor accounts and availability.
+5. Digital Marketplace: E-commerce style listing layout for local goods.
+
+Please structure the resulting SRS with the following standard IEEE formatting:
+1. Introduction (Purpose, Document Conventions, Intended Audience, Scope)
+2. Overall Description (Product Perspective, Product Functions, User Classes and Characteristics, Operating Environment, Design Constraints)
+3. External Interface Requirements (User Interfaces, Software Interfaces, API references)
+4. System Features (Detailed functional breakdown and flow of the features mentioned above)
+5. Other Nonfunctional Requirements (Performance, Scalability, Security standards, Software Quality Attributes)
+
+Ensure the language is highly professional, well-structured, and suitable for a team of Software Engineers or university-level evaluation.
